@@ -1,0 +1,7 @@
+# Bu dosyayi "key.properties" adiyla kopyalayip doldurun (git'e eklenmez).
+# Anahtar olusturma:
+#   keytool -genkey -v -keystore %USERPROFILE%\upload-keystore.jks -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+storePassword=SIFRENIZ
+keyPassword=SIFRENIZ
+keyAlias=upload
+storeFile=C:/Users/KULLANICI/upload-keystore.jks
